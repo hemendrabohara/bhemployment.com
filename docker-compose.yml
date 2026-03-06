@@ -1,0 +1,33 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: bhemploy-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: bh_employment
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: bhemploy_admin
+      MYSQL_PASSWORD: 'Hl-&@13PiJXc'
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      # Automatically initialize database on first run
+      - ./backup-2.18.2026_03-06-30_bhemploy/homedir/public_html/db_setup.sql:/docker-entrypoint-initdb.d/db_setup.sql
+
+  web:
+    image: php:8.2-apache
+    container_name: bhemploy-web
+    restart: always
+    ports:
+      - "8080:80"
+    volumes:
+      - ./backup-2.18.2026_03-06-30_bhemploy/homedir/public_html:/var/www/html
+    depends_on:
+      - db
+    # Install PDO MySQL extension in the container
+    command: >
+      bash -c "docker-php-ext-install pdo pdo_mysql && apache2-foreground"
+
+volumes:
+  db_data:

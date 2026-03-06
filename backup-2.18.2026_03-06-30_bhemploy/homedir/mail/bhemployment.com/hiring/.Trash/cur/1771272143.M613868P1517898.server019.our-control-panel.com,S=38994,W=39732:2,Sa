@@ -1,0 +1,738 @@
+Return-Path: <bounce+88eefc.2568ca-hiring=bhemployment.com@comm3.sulekhainfo.com>
+Delivered-To: hiring@bhemployment.com
+Received: from server019.our-control-panel.com
+	by server019.our-control-panel.com with LMTP
+	id Nq1pJM93k2lKKRcAaDcOIg
+	(envelope-from <bounce+88eefc.2568ca-hiring=bhemployment.com@comm3.sulekhainfo.com>)
+	for <hiring@bhemployment.com>; Tue, 17 Feb 2026 01:47:23 +0545
+Return-path: <bounce+88eefc.2568ca-hiring=bhemployment.com@comm3.sulekhainfo.com>
+Envelope-to: hiring@bhemployment.com
+Delivery-date: Tue, 17 Feb 2026 01:47:23 +0545
+Received: from k22.kb8c70eb.use4.send.mailgun.net ([204.220.184.22]:49602)
+	by server019.our-control-panel.com with esmtps  (TLS1.2) tls TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+	(Exim 4.99.1)
+	(envelope-from <bounce+88eefc.2568ca-hiring=bhemployment.com@comm3.sulekhainfo.com>)
+	id 1vs4nV-00000006Mf9-2CBK
+	for hiring@bhemployment.com;
+	Tue, 17 Feb 2026 01:47:23 +0545
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=sulekhainfo.com; q=dns/txt; s=acl; t=1771272100; x=1771279300;
+ h=Mime-Version: Subject: Subject: Reply-To: Message-Id: Content-Type: Date: From: From: To: To: Sender: Sender;
+ bh=kR/zDQdHnc0Ki/iiG/Q68Q8crhhCdVQgpy+dZCSGQFg=;
+ b=c18cT7vBSKKe0OZpSx6g8R97owF6XaIcNulUN/o6o7RFD5ICsa77X8yXGp2sHwCyQBDudY8amiko3W5ga8ApPJqnfcBGIDsWRDDK6bHpqR7Ajrn8oIafjKOAxqFFiNJrzCV+QPdoF5bM7JKKN5B3oY/oIqfc7016lDun9c1Ctpo=
+X-Mailgun-Sid: WyI3ZWRlNCIsImhpcmluZ0BiaGVtcGxveW1lbnQuY29tIiwiMjU2OGNhIl0=
+Received: from o130.smtp-out.aclmobile.net (o130.smtp-out.aclmobile.net
+ [103.54.236.130]) by
+ 14fbc7c7e39921b778c967b6601d59de8e86b67eeeb4f3adb2ecdcf9c4de07ad with SMTP id
+ 699377a31ef92bcfe0578f33 (version=TLS1.3, cipher=TLS_AES_128_GCM_SHA256);
+ Mon, 16 Feb 2026 20:01:39 GMT
+X-Mailgun-Sending-Ip: 204.220.184.22
+Sender: sulekha.care@sulekhainfo.com
+To: hiring@bhemployment.com
+From: Sulekha Care Services  <sulekha.care@sulekhainfo.com>
+Date: Tue, 17 Feb 2026 01:31:38 +0530
+Content-Type: multipart/alternative;
+ boundary=7b094316ad7f468567601ccda7033ed3acb8be078b80772536f132ddf0d4
+Message-Id: A.1771272098377909840.43200.1167.6.1.0.0.1#hiring@bhemployment.com
+Reply-To: SenthilKumarMU@sulekha.com
+Subject: Almost There! Complete Your Caregiver Profile Now
+Mime-Version: 1.0
+X-Unique-Id: A.1771272098377909840.43200.1167.6.1.0.0.1#hiring@bhemployment.com#{"XAPIheader":"xapi-3b128ba5-0b79-470c-8e7a-5d6e3b75aa6f"}
+X-Spam-Status: No, score=1.6
+X-Spam-Score: 16
+X-Spam-Bar: +
+X-Ham-Report: Spam detection software, running on the system "server019.our-control-panel.com",
+ has NOT identified this incoming email as spam.  The original
+ message has been attached to this so you can view it or label
+ similar future email.  If you have any questions, see
+ root\@localhost for details.
+ Content preview:  EmailTemplate-Responsive Dear B&H Employment & Consultancy
+    INC, 
+ Content analysis details:   (1.6 points, 5.0 required)
+  pts rule name              description
+ ---- ---------------------- --------------------------------------------------
+  0.0 URIBL_BLOCKED          ADMINISTRATOR NOTICE: The query to URIBL was blocked.
+                             See
+                             http://wiki.apache.org/spamassassin/DnsBlocklists#dnsbl-block
+                              for more information.
+                             [URI: fonts.googleapis.com]
+                             [URI: sulekhainfo.com]
+                             [URI: sulekha.com]
+                             [URI: aclmails.in]
+                             [URI: sulekha.io]
+  0.0 RCVD_IN_DNSWL_BLOCKED  RBL: ADMINISTRATOR NOTICE: The query to DNSWL
+                             was blocked.  See
+                             http://wiki.apache.org/spamassassin/DnsBlocklists#DnsBlocklists-dnsbl-block
+                              for more information.
+                             [204.220.184.22 listed in list.dnswl.org]
+  0.0 RCVD_IN_VALIDITY_RPBL_BLOCKED RBL: ADMINISTRATOR NOTICE: The query to
+                              Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                            [204.220.184.22 listed in bl.score.senderscore.com]
+  0.0 RCVD_IN_VALIDITY_CERTIFIED_BLOCKED RBL: ADMINISTRATOR NOTICE: The
+                             query to Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                         [204.220.184.22 listed in sa-trusted.bondedsender.org]
+  0.0 RCVD_IN_VALIDITY_SAFE_BLOCKED RBL: ADMINISTRATOR NOTICE: The query to
+                              Validity was blocked.  See
+                             https://knowledge.validity.com/hc/en-us/articles/20961730681243
+                              for more information.
+                             [204.220.184.22 listed in sa-accredit.habeas.com]
+ -0.0 SPF_PASS               SPF: sender matches SPF record
+ -0.1 DKIM_VALID_AU          Message has a valid DKIM or DK signature from author's
+                             domain
+ -0.1 DKIM_VALID             Message has at least one valid DKIM or DK signature
+  0.1 DKIM_SIGNED            Message has a DKIM or DK signature, not necessarily valid
+  0.1 TRACKER_ID             BODY: Incorporates a tracking ID number
+  0.1 MIME_HTML_ONLY         BODY: Message only has text/html MIME parts
+  0.3 MPART_ALT_DIFF         BODY: HTML and text parts are different
+  0.0 HTML_MESSAGE           BODY: HTML included in message
+  1.2 INVALID_MSGID          Message-Id is not valid, according to RFC 2822
+  0.0 T_REMOTE_IMAGE         Message contains an external image
+X-Spam-Flag: NO
+
+--7b094316ad7f468567601ccda7033ed3acb8be078b80772536f132ddf0d4
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=UTF-8
+
+<html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:schemas-microso=
+ft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office">
+  <head>
+    <link rel=3D"preconnect" href=3D"https://fonts.googleapis.com" />
+    <link rel=3D"preconnect" href=3D"https://fonts.gstatic.com" crossorigin=
+=3D"" />
+    <link href=3D"https://fonts.googleapis.com/css2?family=3DGriffy&family=
+=3DOutfit:wght@100..900&family=3DPacifico&family=3DPlaywrite+FR+Moderne:wgh=
+t@100..400&family=3DPoppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0=
+,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&disp=
+lay=3Dswap" rel=3D"stylesheet" />
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+" />
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+    <title>EmailTemplate-Responsive</title>
+    <style type=3D"text/css">
+                        /* What it does: Remove spaces around the email des=
+ign added by some email clients. */
+                        /* Beware: It can remove the padding / margin and a=
+dd a background color to the compose a reply window. */
+                        html, body {
+                        margin: 0 !important;
+                        padding: 0 !important;
+                        height: 100% !important;
+                        width: 100% !important;
+                        }
+                        /* What it does: Stops email clients resizing small=
+ text. */
+                        * {
+                        -ms-text-size-adjust: 100%;
+                        -webkit-text-size-adjust: 100%;
+                        }
+                        /* What it does: Forces Outlook.com to display emai=
+ls full width. */
+                        .ExternalClass {
+                        width: 100%;
+                        }
+                        /* What is does: Centers email on Android 4.4 */
+                        div[style*=3D"margin: 16px 0"] {
+                        margin: 0 !important;
+                        }
+                        /* What it does: Stops Outlook from adding extra sp=
+acing to tables. */
+                        table, td {
+                        mso-table-lspace: 0pt !important;
+                        mso-table-rspace: 0pt !important;
+                        }
+                        /* What it does: Fixes webkit padding issue. Fix fo=
+r Yahoo mail table alignment bug. Applies table-layout to the first 2 table=
+s then removes for anything nested deeper. */
+                        table {
+                        border-spacing: 0 !important;
+                        border-collapse: collapse !important;
+                        table-layout: fixed !important;
+                        margin: 0 auto !important;
+                        }
+                        table table table {
+                        table-layout: auto;
+                        }
+                        /* What it does: Uses a better rendering method whe=
+n resizing images in IE. */
+                        img {
+                        -ms-interpolation-mode: bicubic;
+                        }
+                        /* What it does: Overrides styles added when Yahoo'=
+s auto-senses a link. */
+                        .yshortcuts a {
+                        border-bottom: none !important;
+                        }
+                        /* What it does: Another work-around for iOS meddli=
+ng in triggered links. */
+                        a[x-apple-data-detectors] {
+                        color: inherit !important;
+                        }
+                      </style>
+    <style type=3D"text/css">
+                        /* What it does: Hover styles for buttons */
+                        .button-td, .button-a {
+                        transition: all 100ms ease-in;
+                        }
+
+                        /*
+                        .button-td:hover,
+                        .button-a:hover {
+                        background: #ee313b !important;
+                        border-color: #ee313b !important;
+                        color: #fff !important;
+                        }*/
+
+                        /* Media Queries */
+                        @media screen and (max-width: 600px) {
+                        .email-container {
+                        width: 100% !important;
+                        }
+                        /* What it does: Forces elements to resize to the f=
+ull width of their container. Useful for resizing images beyond their max-w=
+idth. */
+                        .fluid, .fluid-centered {
+                        width: 100% !important;
+                        height: auto !important;
+                        margin-left: auto !important;
+                        margin-right: auto !important;
+                        }
+                        /* And center justify these ones. */
+                        .fluid-centered {
+                        margin-left: auto !important;
+                        margin-right: auto !important;
+                        }
+                        /* What it does: Forces table cells into full-width=
+ rows. */
+                        .stack-column, .stack-column-center {
+                        display: block !important;
+                        width: 100% !important;
+                        max-width: 100% !important;
+                        direction: ltr !important;
+                        }
+                        /* And center justify these ones. */
+                        .stack-column-center {
+                        text-align: center !important;
+                        }
+                        .mobi-left{text-align: left!important;}
+                        /* What it does: Generic utility class for centerin=
+g. Useful for images, buttons, and nested tables. */
+                        .center-on-narrow {
+                        text-align: center !important;
+                        display: block !important;
+                        margin-left: auto !important;
+                        margin-right: auto !important;
+                        float: none !important;
+                        }
+                        table.center-on-narrow {
+                        display: inline-block !important;
+                        }
+                        .pad-rt-50 {
+                        padding-right: 0px !important;
+                        }
+                        .fluid-artist {
+                        width: 80px!important;
+                        height: 80px!important;
+                        }
+                        .artist-blk {
+                        width: 33%!important;
+                        display: inline-block!important;
+                        }
+                        .mobi-hide {
+                        display: none!important;
+                        }
+                        .trending-blk {
+                        width: 48%!important;
+                        display: inline-block!important;
+                        }
+                        .logo-width{width: 35%!important;}
+                        .nri-width{width: 20%!important;}
+                        .pad-mob-10{padding: 10px!important;display: block!=
+important;}
+                        .pad-mob-5-0{padding: 5px 0!important;}
+                        .pad-mob-thank{padding:10px 5px 10px!important;}
+                        .pad-mob-thank p{font-size:25px!important;line-heig=
+ht:32px!important;}
+                        .pad-mob-paragraph{padding:0px 5px 10px!important;}
+                        .pad-mob-offer{padding:10px 5px 10px!important;}
+                        .pad-mob-offer p{font-size: 18px!important;}
+                        .pad-mob-30-10{padding: 30px 10px!important;}
+                        .mob-pad-border{padding: 10px 0px!important;border-=
+bottom: 2px #fff solid!important;}
+                        }
+                      </style>
+  </head>
+  <body bgcolor=3D"#e0e0e0" width=3D"100%" style=3D"margin: 0;" yahoo=3D"ya=
+hoo">
+    <table bgcolor=3D"#e0e0e0" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" height=3D"100%" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tr>
+        <td valign=3D"top" align=3D"center">
+          <center style=3D"width: 100%;">
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=
+=3D"center" bgcolor=3D"#fff" width=3D"600" class=3D"email-container" style=
+=3D"width: 600px;background-color: #fff!important;">
+              <tr>
+                <td align=3D"center" valign=3D"top" bgcolor=3D"#fff" style=
+=3D"padding: 10px 0px;background-color: #fff;border-bottom: 1px #ddd solid;=
+">
+                  <table style=3D"font-family:'Raleway',sans-serif;max-widt=
+h: 600px;min-width: 300px;margin: 0 !important;" align=3D"center" cellpaddi=
+ng=3D"0" cellspacing=3D"0" border=3D"0">
+                    <tbody>
+                      <tr>
+                        <td class=3D"logo-width" width=3D"60%" style=3D"">
+                          <table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" class=3D"fluid" align=3D"left" style=3D"">
+                            <tbody>
+                              <tr>
+                                <td align=3D"center" border=3D"0" style=3D"=
+ text-align: center;">
+                                  <a href=3D"https://trkt.aclmails.in/v1/r/=
+BJfXXri4OiOSkK0%2B3nI9bjFeS88C%2FfJA7Dtr6p4Kyhsei%2FQaM9bqTfO0%2FECDRXWUtq1=
+F15qgmyHGh54rQQEIXnX9ipvyC0Pxdc7vMDsXMZc%2BPtlSXQhf8o14u9bEH%2FT%2Fp26%2FWJ=
+yVkprS1Fv6BBxInYfLy%2FhacnFKaPLc3mJIZ%2BWv5frDesqhCDasuCyd6G7Wrwu1AIvEJowAa=
+B2q2HM6ADPgnV2Dngqj4nUB02f932pJLVhXc3usbUfKlJW9OhiQpT126daF4LZVQjE7BhiCl5gg=
+iM8sZsU7sQB735icIZp6u8EMwnRkGDl5SSrQHa7MfTYOZ1jpwKSTzjK2" target=3D"_blank"=
+ title=3D"Sulekha Daycare">
+                                    <img src=3D"https://usimg.sulekha.io/cd=
+n/day-care/promotions/day-care_2024-01-05-06-38-19-943.png" width=3D"135" h=
+eight=3D"40" alt=3D"Daycare Logo" border=3D"0" />
+                                  </a>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                        <td class=3D"nri-width" width=3D"18%" style=3D"">
+                          <table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" align=3D"right" style=3D"">
+                            <tbody>
+                              <tr>
+                                <td style=3D"text-align: center">
+                                  <a href=3D"https://trkt.aclmails.in/v1/r/=
+feYFVjzlLVr0b7XRNaM%2F1%2FueKRHLEumz7gFzn3Oh5otuMW6fi7u5GrN%2B7ife8IVbWNqzb=
+KiyigI3me1eVzkkpkEmKf9VqWCAVFiPO2coYLBGMqXTenanbeOuhTNYJJlqBggKIOGCp6GVaRjN=
+BwFsXz11IGm2QWrk8Wewz2Fg8o9RcyZ%2F5ULk6zZOCo4rWQ5gJiwc8bBf7xmsRUw4tu79ktITn=
+Ud8Ss37KuKzw94KHA1IT9hNZKFG%2Beu0CbJtP0MBTnxUQ4snG3OOFDByT4R2Dsbd9LV4vr0Joc=
+wyFPywaOxFZ%2BDJcKAzh2zwaDaQL2kfmMeJp4DeFOi6C07CcsMwBIIuNnkiMKz5aSwyUalPNFp=
+%2BymIWh30GHzIk2g%3D%3D" title=3D"Google Play" target=3D"_blank">
+                                    <img src=3D"https://usimg.sulekha.io/cd=
+n/events/promotions/events_2024-10-23-05-08-55-539.png" width=3D"100" heigh=
+t=3D"35" alt=3D"Google Play" border=3D"0" class=3D"fluid" />
+                                  </a>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                        <td class=3D"nri-width" width=3D"18%" style=3D"">
+                          <table cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" align=3D"right" style=3D"">
+                            <tbody>
+                              <tr>
+                                <td style=3D"text-align: center">
+                                  <a href=3D"https://trkt.aclmails.in/v1/r/=
+ewmbQGvN2nhDtly%2Bl4hLZ1qZV0rCI2Q5wQyzgE5hJ8Qkx3YgOo37W%2FAr3gZdTXybbZ9h3ev=
+C75qAid%2BJV%2Fot39dU%2BHkHLpVn3YKdeyogKXTUESbbzBp6xl0kv9CxhtS9WUBoG2mwcGd1=
+oIKzAqQP187iPhujVaiOOS08P8wRxJFsmSs7gEcHhOP4U9wXNZfmy965Q7M6YfeqtzTMLqzhhC3=
+kCOFdxKPV7JXWwalb1LoSMnUBxzx3i12Lhvwnn1QX2g8hUvezmU3ftI75DHL5COMjPhCkQyT3HR=
+gCycYJvvagBJIa0y1uRoATQ3MWD5m7CPm%2B0gDN5vpd%2B46efyYliyfR8YTh0U7PzwOMVx9K1=
+RXD9%2FT0%2BtRN1HOSkngfRFXQgiI%3D" title=3D"App Store" target=3D"_blank">
+                                    <img src=3D"https://usimg.sulekha.io/cd=
+n/events/promotions/events_2024-11-04-05-55-34-100.png" width=3D"100" heigh=
+t=3D"35" alt=3D"App Store" border=3D"0" class=3D"fluid" />
+                                  </a>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <tr>
+                <td align=3D"center" valign=3D"top" style=3D"background-col=
+or: #fff;">
+                  <table bgcolor=3D"#fff" style=3D"font-family:'Raleway',sa=
+ns-serif;max-width: 600px;min-width: 300px;padding:0px;display: inline-bloc=
+k;background-color: #fff;" align=3D"center" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0">
+                    <tr>
+                      <td style=3D"padding: 10px 0; text-align: center;">
+                        <p style=3D"font-size: 16px;margin: 0;">Dear B&H Em=
+ployment & Consultancy INC,</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style=3D"padding:10px 0; text-align: center;">
+                        <h2 style=3D"color: #333;margin: 0;">Almost There!<=
+/h2>
+                        <h2 style=3D"color: #6A1B9A;margin: 0;padding-top: =
+5px;">Complete Your Caregiver Profile Now</h2>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style=3D"padding:10px 0; text-align: center;">
+                        <p style=3D"font-size: 16px; color: #444;margin: 0;=
+line-height: 25px;">
+                              Thank you for signing up on Sulekha Care Serv=
+ices!
+                            </p>
+                        <p style=3D"font-size: 16px; color: #444;margin: 0;=
+line-height: 25px;">
+                              You're just one step away from connecting wit=
+h care seekers in your area.
+                            </p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td dir=3D"ltr" valign=3D"top" align=3D"center" style=
+=3D"padding-top: 10px;">
+                        <table cellspacing=3D"0" cellpadding=3D"0" align=3D=
+"center" border=3D"0" class=3D"center-on-narrow">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" style=3D"display: block;=
+border: 2px solid #fff;border-radius:7px;text-align: center;" class=3D"butt=
+on-td">
+                                <a href=3D"https://trkt.aclmails.in/v1/r/E7=
+sfInPUT4vhA2CtdPTLsMlhWzzyf0JHvW2bQtWVSDoa3fEmG4xNoqWXU8tu1rxkOGJPl3fizyHAA=
+KS1sCZzhZhc5oB7hiUpSyjZtvJF8hwQIO3%2BCzTSQedpgWNR56BtPDhI%2FQByVtulI3W3dMQU=
+7lNvAZpATExdgp5UBbLpKgiI3xU%2BWIDlfTVjyDPNY1%2B5UjBSUHPBzapI00DLDsRpEsZ256b=
+LepF4lF9bfja%2BmIdl57Xq5DpiaNFayZ4BJZOeNrp3Rgsvy7fUbjMefAYOyshtiXIfqQQKkvIs=
+XLL6IMxvqUTSMgN%2FrDL0BaBBicM%3D" target=3D"_blank" title=3D"Complete Your =
+Profile" style=3D"background: #6a1b9a; border: 15px solid #6a1b9a; padding:=
+ 0 30px;color: #fff; font-family: sans-serif; font-size: 16px; line-height:=
+ 10px; text-align: center; text-decoration: none; display: block; border-ra=
+dius: 3px;font-weight: 600;" class=3D"button-a">Complete Your Profile</a>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"text-align: center;padd=
+ing: 20px 0 15px;">
+                        <span style=3D"color: #6A1B9A;font-size: 20px;font-=
+weight: 600;display: block;">Grow Your Opportunities</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" style=3D"">
+                        <table align=3D"center" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" style=3D"background-color: #f2e9fc; border-radius:=
+ 10px;padding:15px 20px 5px;display: block;max-width: 560px;">
+                          <tr>
+                            <td class=3D"stack-column-center mobi-hide" wid=
+th=3D"10%" valign=3D"top" style=3D"display: inline-block;padding-bottom: 10=
+px;">
+                              <img src=3D"https://usimg.sulekha.io/cdn/day-=
+care/promotions/day-care_2025-06-17-06-44-28-894.png" width=3D"30" />
+                            </td>
+                            <td class=3D"stack-column-center mob-pad-border=
+" width=3D"90%" style=3D"text-align: left;display: inline-block;padding-bot=
+tom: 10px;">
+                              <strong style=3D"color: #602b85; font-size: 1=
+8px;padding-bottom: 5px;display: block;">Get Matched Instantly</strong>
+                              <span style=3D"font-size: 14px;color: #212121=
+;">Receive job opportunities from verified care seekers in your area fast.<=
+/span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"stack-column-center mobi-hide" wid=
+th=3D"10%" valign=3D"top" style=3D"display: inline-block;padding-bottom: 10=
+px;">
+                              <img src=3D"https://usimg.sulekha.io/cdn/day-=
+care/promotions/day-care_2025-06-17-06-44-28-894.png" width=3D"30" />
+                            </td>
+                            <td class=3D"stack-column-center mob-pad-border=
+" width=3D"90%" style=3D"text-align: left;display: inline-block;padding-bot=
+tom: 10px;">
+                              <strong style=3D"color: #602b85; font-size: 1=
+8px;padding-bottom: 5px;display: block;">Real-Time Job Alerts</strong>
+                              <span style=3D"font-size: 14px;color: #212121=
+;">Stay updated with instant notifications for jobs that match your availab=
+ility.</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"stack-column-center mobi-hide" wid=
+th=3D"10%" valign=3D"top" style=3D"display: inline-block;padding-bottom: 10=
+px;">
+                              <img src=3D"https://usimg.sulekha.io/cdn/day-=
+care/promotions/day-care_2025-06-17-06-44-28-894.png" width=3D"30" />
+                            </td>
+                            <td class=3D"stack-column-center mob-pad-border=
+" width=3D"90%" style=3D"text-align: left;display: inline-block;padding-bot=
+tom: 10px;">
+                              <strong style=3D"color: #602b85; font-size: 1=
+8px;padding-bottom: 5px;display: block;">Connect Seamlessly</strong>
+                              <span style=3D"font-size: 14px;color: #212121=
+;">Reach out to families directly via in-app or calls</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"stack-column-center mobi-hide" wid=
+th=3D"10%" valign=3D"top" style=3D"display: inline-block;padding-bottom: 10=
+px;">
+                              <img src=3D"https://usimg.sulekha.io/cdn/day-=
+care/promotions/day-care_2025-06-17-06-44-28-894.png" width=3D"30" />
+                            </td>
+                            <td class=3D"stack-column-center mob-pad-border=
+" width=3D"90%" style=3D"text-align: left;display: inline-block;padding-bot=
+tom: 10px;">
+                              <strong style=3D"color: #602b85; font-size: 1=
+8px;padding-bottom: 5px;display: block;">Tailored Job Posts</strong>
+                              <span style=3D"font-size: 14px;color: #212121=
+;">View jobs aligned with your expertise-nonnying, elder care, disability s=
+upport, and more.</span>
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class=3D"stack-column-center mobi-hide" wid=
+th=3D"10%" valign=3D"top" style=3D"display: inline-block;padding-bottom: 10=
+px;">
+                              <img src=3D"https://usimg.sulekha.io/cdn/day-=
+care/promotions/day-care_2025-06-17-06-44-28-894.png" width=3D"30" />
+                            </td>
+                            <td class=3D"stack-column-center mob-pad-border=
+" width=3D"90%" style=3D"text-align: left;display: inline-block;padding-bot=
+tom: 10px;">
+                              <strong style=3D"color: #602b85; font-size: 1=
+8px;padding-bottom: 5px;display: block;">Flexible Work Options</strong>
+                              <span style=3D"font-size: 14px;color: #212121=
+;">Choose assignments that fit your schedule-hourly, part-time, or full-tim=
+e.</span>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style=3D"text-align: center; padding:10px 30px 20=
+px 30px; font-size: 16px; color: #333;">
+                        <p style=3D"line-height: 25px;margin: 0;">
+                          <strong>Don't miss out on opportunities!</strong>
+                          <br />
+                              The sooner your profile is complete, the soon=
+er you can get matched.
+                            </p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td dir=3D"ltr" valign=3D"top" align=3D"center" style=
+=3D"">
+                        <table cellspacing=3D"0" cellpadding=3D"0" align=3D=
+"center" border=3D"0" class=3D"center-on-narrow">
+                          <tbody>
+                            <tr>
+                              <td align=3D"center" style=3D"display: block;=
+border: 2px solid #fff;border-radius:7px;text-align: center;" class=3D"butt=
+on-td">
+                                <a href=3D"https://trkt.aclmails.in/v1/r/BN=
+gS9Fx%2ByRw7PDyfEnzndRFQfMEtrUtXDAl%2FesElKZNtaTQhHkSQ9hKKH0ZSKArVOQ1SGH7Ia=
+ooY%2FK80jXI0RDzwjrBj8NrrxdW0txTZaXc8nJpZ6DjjbjAXnv9NtcVJNBvyNWHAXUScyrS%2B=
+BabDtEMXZgcGvEpix3BxbLURcGtulPGgOEXCUhoPj3UY3c37QjdEF24aOtytCk9v%2BXGzXXcyf=
+71bOfkJT49qOvCww60bilnaeaDNNAj6Zy4MPaafOKcdoiUhKtg9wk%2F7bQIo0lus63NRZBXYt5=
+6MvWeXu1lcAIW3M2M5HOAibEZgAm8%3D" target=3D"_blank" title=3D"Complete Your =
+Profile" style=3D"background: #6a1b9a; border: 15px solid #6a1b9a; padding:=
+ 0 30px;color: #fff; font-family: sans-serif; font-size: 16px; line-height:=
+ 10px; text-align: center; text-decoration: none; display: block; border-ra=
+dius: 3px;font-weight: 600;" class=3D"button-a">Complete Your Profile</a>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style=3D"text-align: left; padding:10px 30px 20px=
+ 30px; font-size: 16px; color: #333;">
+                        <p style=3D"font-size: 16px;margin: 0;">
+                              Warm Regards,<br />
+                          <strong style=3D"padding-top: 5px;display: block;=
+">Sulekha Care Services Team</strong>
+                        </p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+            <table cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=
+=3D"center" bgcolor=3D"#f8f5ee" width=3D"600" class=3D"email-container" sty=
+le=3D"width:600px;border-top: 1px #ddd solid;">
+              <tr>
+                <td dir=3D"ltr" align=3D"center" valign=3D"top" width=3D"60=
+0" style=3D"padding:0px;width: 100%;">
+                  <table align=3D"center" bgcolor=3D"#fff" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" width=3D"600" style=3D"width: 100%;backgro=
+und-color: #fff;">
+                    <tr>
+                      <td align=3D"center" width=3D"600" valign=3D"middle" =
+style=3D"padding: 10px 0px 10px;text-align: center;width: 100%;">
+                        <h4 style=3D"color: #666666;margin: 0px;font-family=
+: 'Roboto', sans-serif; font-weight: 500;">Follow us :</h4>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" width=3D"600" valign=3D"middle" =
+style=3D"width:  100%;">
+                        <table cellspacing=3D"0" cellpadding=3D"0">
+                          <tbody>
+                            <tr>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/Y2zXh69d4OAvLd4HopIArVw4oxGR1VYT7qJhthJZF3LL6tuKwPaXOynUdFA=
+HglAYbs6IATyUNcPI%2BVOXWE72oJCHgiwooKbc%2FLluiLMc0RNlrY%2FWOUmtq62Tqs7aOJj%=
+2B%2FiuXjNoMqVIazqJ%2FNOw%2FfgFnZaFcjbTkPC0sDrqMzAXS4V3yhniwDMdr2s1hh4hFTKY=
+AGo9nrWRXvpaY7SvkxGtP7%2Fm3ywHCiYcquARyNUh%2F5Dx7MOvX9mPBfPJr1MAWIfEV363Xhh=
+V0xouNCI7nv79BdhPQ%2BV08dq3%2FDAAquPbu2A8PCgwUPYuhi4kJVAa4X5DOEBxEUzJCHvrF6=
+mXvZs%2BibV6Dfq0%3D">
+                                  <img title=3D"Facebook" src=3D"https://lo=
+calservices.sulekha.com/common/images/mailer/facebook.png" alt=3D"Fb" width=
+=3D"32" height=3D"32" />
+                                </a>
+                              </td>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/mYCvK4ZdQCgM1M3qT26eEDQfj6kvWatv9MhTJEY2fN3JhL%2BrKj8SgChiz=
+9ND%2BseQHyk%2B8xqg97tQ979z%2BOYL2e7AT%2BKTawvIH6bWNPY%2FgwbgSckPidEuvOcWpc=
+kjPTJneD5tohFFmFY3q4Q9236e99nTQ7WWfx5nEEUq5J3vcA%2FvR0rxulntd%2FLZ%2BtWibdD=
+6XOIR7VZSSyeZhPG6YcK4%2FbMlM35f5a%2FDA0PTpq3%2BmxCJdSCPn3l4JqwQHCJkfAbfxu9I=
+RAWXJUy1Vatr0Dg2q6lfkcicg3nhBkEeoDyhrXtOUS3ZoY1sNdlbjUOaAVKSuflV">
+                                  <img title=3D"X" src=3D"https://localserv=
+ices.sulekha.com/common/images/mailer/twiter.png" alt=3D"x" width=3D"32" he=
+ight=3D"32" />
+                                </a>
+                              </td>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/0vy6NUIu32X823ZGcaruKtEWG8EW%2Fp9x%2BhNMqA%2FUSIjwGmur3%2Bq=
+CoUO5vHYZq4l%2F1xyqxGLsaDxWBX7a4gG%2B%2Bd6Y95GWbIyFRKycEn8LZlRHnzjTtOGi8fkw=
+byTWkOpoJnFimYHb6GmlwMbOMcHl8mrWuPr0VmuBWKg%2B8v7c9VfXFIdWUGciunKYeYg335eEY=
+oO2TZFZIHXqEYtGAtvs7ak5NbQwMFbFJGYEfixvJdPoL5CzCFduzO69uq3PSxO02v0USC%2BMY4=
+%2B873JTzBYglI%2FcR9ws2rAG9ZFhhllbl4L18pH68Z5VzoLJs1tJrrzbPu%2FdqwKuGe6wQs%=
+2FopNGWLJvueTgeVLYD">
+                                  <img title=3D"Instagram" src=3D"https://l=
+ocalservices.sulekha.com/common/images/mailer/instagram.png" alt=3D"Inst" w=
+idth=3D"32" height=3D"32" />
+                                </a>
+                              </td>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/8g8DDMuhsYq7Rj16yR08IQWtjA5Qwa0AMaNYotm%2BTvkQGLc43Fc4nNrCK=
+Al3mNQ8e7Dnq8tEUhEuUnOXD21rls7hEBAULHhxLcneJ08eZ%2B0gpgS5FZv9e9EJld182rDE8I=
+lDvfQeYydrQDKTbNzxYwvyhwf%2F5yCK5NhYhkK5642%2FkWAb2HVOSa%2BodJkPvz9BC0KzFg8=
+%2F93%2BWxW3c3BRmuaQfKnboH1ECrj6eCLfwQpmOdYe8HFGpUtO56t%2F88SLQX4bFICNAFXy6=
+QreUubeALDoAR%2F5qdP3oACx6sJtgh2wCtDw0m5YpX5kmhW8aet9cTHoP9vmIlpJvilDHkMvTT=
+EmI2lKwbw%3D%3D">
+                                  <img title=3D"Youtube" src=3D"https://loc=
+alservices.sulekha.com/common/images/mailer/youtube.png" alt=3D"P" width=3D=
+"32" height=3D"32" />
+                                </a>
+                              </td>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/%2BxhQJFkti2UA49G0Y5IvF39sYsXF2CpfIf0NPBCXQpiaOgaxn3oKNcSlS=
+WCE8gDaBsRBiskCbZWBculTEZge5MdrbFUy71j1zIU3br1QGjUxONC4vVPsfrPe11v%2BkNNdN1=
+lIGjgMqmoqS%2FYQCXvXSs%2FgBpcOvSyY35RB4riss5%2FSyyHOS1ZzKJRq%2B16OFoeVQCIWs=
+jiOKR0LUA3GPn86tsfvlAid5xqMXvyYI76tUuzoVUsP8C7V0%2Bo11dOeUOITEwa5ohpaeZbkhW=
+z%2ByEzD1nMac3ciIvds%2Fn0T3hoeWs5%2BtDhc%2BXK9e74ihcYmS9Lc7PffFFvvnuqxvVo6y=
+8IQ4IR6ckbG7Q%3D%3D">
+                                  <img title=3D"Pinterest" src=3D"https://l=
+ocalservices.sulekha.com/common/images/mailer/pinterest.png" alt=3D"P" widt=
+h=3D"32" height=3D"32" />
+                                </a>
+                              </td>
+                              <td style=3D"padding: 0px 10px;" width=3D"40"=
+ align=3D"center" valign=3D"middle">
+                                <a target=3D"_blank" href=3D"https://trkt.a=
+clmails.in/v1/r/e7O6IuC9gr%2FWO60860VDXwd76ZDN88KZUTpVtRHmat%2FeBqKY7xD%2B4=
+ApuCUEq8OImv3JpLLmpFXVrFDtkht6EFloo6blusx3b1vYhC%2FX63oBqKrAY8LkZ1H2vLWUzRD=
+RJCvmjzJU%2Fnkq6h6MXvfclrPfN7AM0mktbhjTHMteQ4fE3%2B%2FK%2FC1xg8yLXlKxRqOmOW=
+7yKFGV9aMbfKGGGq0%2BSnu%2FYyyHDRm90X360kp%2B7mm8bWhjQSqO3nSsqppykG360edU3Wd=
+l02TskO0MRvNjCIoT9zNRcC%2Fzljq9GXuwks15RmE1yfVokbhpEBG4i1emzjVjkWFN5VZwcOYX=
+tY8WSvsQnR%2FICNHpAuANfdQfN426nctc%3D">
+                                  <img title=3D"LinkedIn" src=3D"https://us=
+img.sulekha.io/cdn/ittraining/promotions/ittraining_2024-01-22-08-31-00-670=
+.png" alt=3D"LinkedIn" width=3D"32" height=3D"32" />
+                                </a>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" width=3D"600" valign=3D"middle" =
+style=3D"padding: 5px 0px;width:  100%;">
+                        <h5 style=3D"color: #666666;margin: 0px;font-family=
+:BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-=
+weight: 500;">
+                              Contact us: <a style=3D"color: #666666;text-d=
+ecoration: underline;" target=3D"_blank" href=3D"mailto:us.sulekha@sulekha.=
+com">us.sulekha@sulekha.com </a>&nbsp;&nbsp;<a style=3D"color: #666666;text=
+-decoration: underline;font-family:BlinkMacSystemFont, 'Segoe UI', Roboto, =
+Helvetica, Arial, sans-serif;font-weight: 500;" target=3D"_blank" href=3D"t=
+el:+1-512-788-5300">+1-512-788-5300</a>
+                        </h5>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width=3D"600" align=3D"center" colspan=3D"2" styl=
+e=3D"background:#f0f0f0; border-bottom:solid 1px #ddd; width:  100%;">
+                        <p style=3D"color:#000; font-family:Arial, Helvetic=
+a, sans-serif;;font-size:11px;margin:10px;text-align:center;">
+                              &copy; 2026 Copyright Sulekha.com | <a href=
+=3D"https://trkt.aclmails.in/v1/r/c03GoYgXORHjAZAfm1yTdYFjbP%2FdLlKdDo2Urpl=
+I4PU4M7SH1458TmQ2tvaCtl%2FLwtfyF%2BMv%2Fxp5ZcYIDBYxonW5wemIQavXRcmQISbWQiPT=
+f8IU2NUk4FMjchFeZpAuHi%2Fd%2FE6MPnD7mKD%2FGKR4ixnQ6Qf%2BfHMv2TGsNfu9Nqa8vYW=
+%2Fauqbbei%2Fasq0UO8wXiDWXqfG1JjyoyajMJ1GmLBqOQCQmL5OUQMUhscCuywQbdA%2B1%2F=
+14S%2BUZRT1UsK9Ejcv7VXVs1JEhlHeDc3WAJG5i743W4dm0TxeWuD0%3D" style=3D"color:=
+#30A4EA;font-weight: normal;text-decoration: none;">Privacy Policy</a> | <a=
+ href=3D"https://trkt.aclmails.in/v1/r/D8HeKeQUlpVRJlz92UQm91A%2BdfYjk0Xw9q=
+wf%2F6oTYat%2B9x%2BF%2B8g2CgozjvfxTJMPSma0QFIq3UcwYKcj8gniEf7B5AHEu938hX%2B=
+aiVQ3EBz6Yu1GNEQsavjQU2%2FqdWl7GeKGeT9UzWD2A3qz33jfrC8mStMas25uiy%2BTrtePUE=
+t0uKvwbS0xscDe%2FJvv212Am3oUN3oV6uh%2BHypygmkLYRDMQjRNgSY216bBQXXkl6nINnsSR=
+mFz6191Q%2BuKY52JiACQ8erL%2BMlqYPSbN0CskJLiFOlW" style=3D"color:#30A4EA;fon=
+t-weight: normal;text-decoration: none;">Terms & Conditions</a> | All Right=
+s Reserved
+                            </p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align=3D"center" valign=3D"middle">
+                        <h5 style=3D"color: #666666;margin: 0px;" />
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </center>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html><img src=3D"https://trkt.aclmails.in/v1/w/gLQ0xWvyz4fXGkWMTuDcP703px=
+WMSJ7lVlmMJqecacFo2c4YPX%2FQ2b6%2B3aNYeBJBEIeOzE3Za9tHsoyFVY9DERTh1u26WyxXk=
+UEyf6JXKo9oFNuZF4xAzvrXdkNTil3pK3XwM3Cv0RR4gnspFx8k9NRdnTHepM0HPnfsHfVtG%2B=
+8C5ygOqpwlr9Gt%2B1%2BELzoGtQqM4q6z%2FdGFr2iqyon2lA%3D%3D"  width=3D"1" heig=
+ht=3D"1" border=3D"0">
+--7b094316ad7f468567601ccda7033ed3acb8be078b80772536f132ddf0d4--
